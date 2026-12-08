@@ -8,8 +8,7 @@
 |---|---|---|
 | @LOGIN_API | API | <nom prénom> |
 | @LOGIN_WORKER | Worker | <nom prénom> |
-| @LOGIN_INFRA | Plateforme | <nom prénom> |
-| @LOGIN_OPS | CI & Ops | <nom prénom> |
+| @RomainDrouet | Plateforme, CI & Ops | Drouet Romain |
 
 <!--
 Règles :
