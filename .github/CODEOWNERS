@@ -9,15 +9,15 @@
 /worker/                 @Reidjii
 
 # Rôle 3 — Plateforme
-/infra/                  @LOGIN_INFRA
-/compose.yml             @LOGIN_INFRA
-/stack.yml               @LOGIN_INFRA
+/infra/                  @RomainDrouet
+/compose.yml             @RomainDrouet
+/stack.yml               @RomainDrouet
 
 # Rôle 4 — CI & Ops
-/.github/workflows/      @LOGIN_OPS
-/observability/          @LOGIN_OPS
+/.github/workflows/      @RomainDrouet
+/observability/          @RomainDrouet
 
 # Fichiers communs : toute l'équipe
-/docs/                   @Reidjii @Reidjii @LOGIN_INFRA @LOGIN_OPS
-/tests/                  @Reidjii @Reidjii @LOGIN_INFRA @LOGIN_OPS
-/RENDU.md                @Reidjii @Reidjii @LOGIN_INFRA @LOGIN_OPS
+/docs/                   @Reidjii @Reidjii @RomainDrouet @RomainDrouet
+/tests/                  @Reidjii @Reidjii @RomainDrouet @RomainDrouet
+/RENDU.md                @Reidjii @Reidjii @RomainDrouet @RomainDrouet

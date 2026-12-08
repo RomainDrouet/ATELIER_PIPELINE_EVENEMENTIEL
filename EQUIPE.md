@@ -7,8 +7,7 @@
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
 | @Reidjii | API, Worker | Wassim BOUKHARI |
-| @LOGIN_INFRA | Plateforme | <nom prénom> |
-| @LOGIN_OPS | CI & Ops | <nom prénom> |
+| @RomainDrouet | Plateforme, CI & Ops | Drouet Romain |
 
 <!--
 Règles :
