@@ -3,10 +3,10 @@
 # Équipe de 3 : la même personne remplace @LOGIN_INFRA et @LOGIN_OPS.
 
 # Rôle 1 — API
-/api/                    @LOGIN_API
+/api/                    @Reidjii
 
 # Rôle 2 — Worker
-/worker/                 @LOGIN_WORKER
+/worker/                 @Reidjii
 
 # Rôle 3 — Plateforme
 /infra/                  @RomainDrouet
@@ -18,6 +18,6 @@
 /observability/          @RomainDrouet
 
 # Fichiers communs : toute l'équipe
-/docs/                   @LOGIN_API @LOGIN_WORKER @RomainDrouet @RomainDrouet
-/tests/                  @LOGIN_API @LOGIN_WORKER @RomainDrouet @RomainDrouet
-/RENDU.md                @LOGIN_API @LOGIN_WORKER @RomainDrouet @RomainDrouet
+/docs/                   @Reidjii @Reidjii @RomainDrouet @RomainDrouet
+/tests/                  @Reidjii @Reidjii @RomainDrouet @RomainDrouet
+/RENDU.md                @Reidjii @Reidjii @RomainDrouet @RomainDrouet

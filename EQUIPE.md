@@ -1,13 +1,12 @@
 # 👥 Équipe
 
-**Nom de l'équipe** : <nom de l'équipe>
+**Nom de l'équipe** : Les Deux
 
-**Dépôt** : https://github.com/<owner>/<repo>
+**Dépôt** : https://github.com/RomainDrouet/ATELIER_PIPELINE_EVENEMENTIEL
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_API | API | <nom prénom> |
-| @LOGIN_WORKER | Worker | <nom prénom> |
+| @Reidjii | API, Worker | Wassim BOUKHARI |
 | @RomainDrouet | Plateforme, CI & Ops | Drouet Romain |
 
 <!--
